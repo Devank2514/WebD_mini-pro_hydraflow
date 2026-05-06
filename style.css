@@ -1,0 +1,121 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    /* 🏋️ Fitness background image */
+    background: 
+        linear-gradient(rgba(0,0,0,0.60), rgba(0,0,0,0.60)),
+        url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Center container */
+.container {
+    text-align: center;
+}
+
+/* Glass card */
+.card {
+    background: rgba(255,255,255,0.78);
+    backdrop-filter: blur(14px);
+    padding: 25px;
+    border-radius: 18px;
+    width: 340px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+    animation: fadeIn 0.5s ease;
+}
+
+/* Title */
+h2 {
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: #ddd;
+    margin-bottom: 15px;
+}
+
+/* Inputs */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    padding: 10px 12px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    font-weight: 500;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Button colors */
+.primary {
+    background: #2196f3;
+    color: white;
+}
+
+.secondary {
+    background: #4caf50;
+    color: white;
+}
+
+.danger {
+    background: #f44336;
+    color: white;
+}
+
+/* Buttons layout */
+.buttons {
+    display: flex;
+    justify-content: center;
+}
+
+/* Progress bar */
+.progress-bar {
+    width: 100%;
+    height: 22px;
+    background: #ddd;
+    border-radius: 50px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+#progressFill {
+    height: 100%;
+    width: 0%;
+    background: #2196f3;
+    transition: width 0.4s ease, background 0.4s ease;
+}
+
+/* Message */
+#message {
+    font-weight: bold;
+    margin-top: 10px;
+    color: #222;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {opacity:0; transform: translateY(10px);}
+    to {opacity:1; transform: translateY(0);}
+}
